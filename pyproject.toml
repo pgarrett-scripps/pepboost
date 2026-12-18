@@ -3,6 +3,7 @@ name = "pepboost"
 version = "0.1.0"  # Replace with actual version or dynamic method
 description = "Awesome pepboost created by pgarrett-scripps"
 readme = "README.md"
+license = {file = "LICENSE"}
 authors = [
     {name = "pgarrett-scripps"}
 ]
