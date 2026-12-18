@@ -8,13 +8,24 @@ authors = [
     {name = "pgarrett-scripps"}
 ]
 urls = { "Homepage" = "https://github.com/pgarrett-scripps/pepboost/" }
-requires-python = ">=3.7"
+requires-python = ">=3.10"
 dependencies = [
     "numpy",
     "uniplot",
     "xgboost",
     "scikit-learn",
     "pandas"
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+    "coverage",
+    "flake8",
+    "black",
+    "isort",
+    "pytest-cov",
+    "mypy",
 ]
 
 [tool.setuptools.packages]
